@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace Default Presets",
+    "description": "Choose a default Agent preset for new conversations in each workspace, and a separate default preset for subagents; adjust them from the New Session row. Also includes an opt-in, off-by-default “deferred preset” special mode where a model picks the new conversation’s preset on the first message from your priority list. Explicit choices always win. The settings panel embeds into the Wioaa toolbox when available and otherwise uses its own Settings entry."
+  }
+}

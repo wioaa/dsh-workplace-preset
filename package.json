@@ -1,0 +1,67 @@
+{
+  "name": "dsh-workplace-preset",
+  "version": "0.3.0",
+  "description": "为每个工作区的新对话指定默认 Agent 预设，并可单独指定子智能体的默认预设；另有默认关闭的「预设后置」特殊模式；设置面板优先嵌入 Wioaa 插件工具栏，没有工具栏时自动使用独立设置页。",
+  "license": "MIT",
+  "author": "wioaa",
+  "homepage": "https://github.com/wioaa/dsh-workplace-preset#readme",
+  "bugs": {
+    "url": "https://github.com/wioaa/dsh-workplace-preset/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wioaa/dsh-workplace-preset.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "agent-preset",
+    "workspace",
+    "subagent",
+    "settings",
+    "toolbox"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

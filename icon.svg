@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="Workspace Default Presets">
+  <defs>
+    <linearGradient id="dwp-bg" x1="4" y1="3" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="35" height="35" rx="9.5" fill="url(#dwp-bg)"/>
+  <rect x="0.5" y="0.5" width="35" height="35" rx="9.5" stroke="#0F172A" stroke-opacity="0.18"/>
+  <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round">
+    <path d="M8 12.5h9.5"/>
+    <path d="M24.5 12.5H28"/>
+    <path d="M8 23.5h3.5"/>
+    <path d="M15.5 23.5H28"/>
+  </g>
+  <circle cx="20.5" cy="12.5" r="3" fill="#FFFFFF"/>
+  <circle cx="12" cy="23.5" r="3" fill="#FFFFFF"/>
+  <circle cx="20.5" cy="12.5" r="1.25" fill="#2563EB"/>
+  <circle cx="12" cy="23.5" r="1.25" fill="#2563EB"/>
+</svg>
